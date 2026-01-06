@@ -1,0 +1,8 @@
+*{
+    background: rgb(49, 218, 136);
+}
+
+.head{
+    display: flex;
+    gap: 20px;
+}
